@@ -1,0 +1,182 @@
+.pet-profile-page {
+  padding: 24px 20px 100px;
+  min-height: 100vh;
+  background: #faf5ee;
+}
+
+.profile-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 15px;
+  color: #555;
+  cursor: pointer;
+  padding: 0;
+}
+
+.edit-btn {
+  background: none;
+  border: none;
+  font-size: 15px;
+  color: #e87040;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.profile-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+.profile-avatar-circle {
+  width: 110px;
+  height: 110px;
+  background: #d4e5c9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pet-emoji-big {
+  font-size: 54px;
+  line-height: 1;
+}
+
+.profile-pet-name {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin: 10px 0 8px;
+}
+
+.status-badge {
+  background: #d4e5c9;
+  color: #3d7a38;
+  padding: 4px 18px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.stats-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.stat-card {
+  flex: 1;
+  background: #fff;
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.06);
+}
+
+.stat-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #e87040;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.pet-details-heading {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 16px;
+}
+
+.action-btn-row {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-primary {
+  flex: 1;
+  background: #e87040;
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  padding: 15px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-outline {
+  flex: 1;
+  background: transparent;
+  color: #e87040;
+  border: 2px solid #e87040;
+  border-radius: 14px;
+  padding: 15px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.schedule-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.schedule-form label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: -4px;
+}
+
+.schedule-form input {
+  border: 1.5px solid #e8ddd4;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 14px;
+  background: #fff;
+  outline: none;
+  color: #1a1a1a;
+}
+
+.schedule-form input:focus {
+  border-color: #e87040;
+}
+
+.form-action-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.success-msg {
+  background: #d4e5c9;
+  color: #3a6e35;
+  padding: 11px 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
